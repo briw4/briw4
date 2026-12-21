@@ -53,6 +53,4 @@ A computer engineering student with a strong interest in software development, n
 
 ![Snake animation](https://raw.githubusercontent.com/briw4/briw4/output/github-contribution-grid-snake-dark.svg)
 
-*⭐ Star my repos if you find them useful!*
-
 </div>
