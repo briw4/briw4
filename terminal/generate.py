@@ -73,7 +73,7 @@ def add(spans, h=LH, when=None, banner=None):
 for row in BANNER:
     add(None, h=B_LH, banner=row)
 add([], h=EMPTY_H)
-add([("Welcome to your Portfolio Management System!", TEXT, False)])
+add([(CONFIG["welcome"], TEXT, False)])
 add([("For the list of available commands, type 'help'.", TEXT, False)])
 
 
