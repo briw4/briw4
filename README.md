@@ -4,7 +4,7 @@ A computer engineering student with a strong interest in software development, n
 
 <div align="center">
 
-<a href="https://briwa.vercel.app/#terminal"><img src="terminal/terminal.svg" alt="Terminal portfolio" width="100%" /></a>
+<picture><img src="terminal/terminal.svg" alt="Terminal portfolio" width="100%" /></picture>
 
 </div>
 
