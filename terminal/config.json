@@ -1,0 +1,15 @@
+{
+  "whois": "hey I am Briwa! A passionate computer science student",
+  "projects": [
+    {"title": "AgentTesla Malware Analysis", "tags": ["Malware Analysis", ".NET", "MITRE ATT&CK"]},
+    {"title": "Music Store", "tags": ["Spring Boot", "Angular", "Docker"]},
+    {"title": "Monitoring Stack Automation", "tags": ["Ansible", "Prometheus", "Grafana"]},
+    {"title": "Private IPFS Cluster", "tags": ["Ansible", "IPFS", "Ansible Vault"]},
+    {"title": "Incremental Game", "tags": [".NET", "SignalR", "Entity Framework"]},
+    {"title": "DFIR - Compromised Web Server", "tags": ["Volatility", "Sleuth Kit", "plaso", "YARA"]}
+  ],
+  "social": [
+    {"name": "GitHub", "url": "https://github.com/briw4"},
+    {"name": "Linktree", "url": "https://linktr.ee/its.briwa"}
+  ]
+}

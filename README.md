@@ -2,6 +2,12 @@
 # Hi, I'm briw4
 A computer engineering student with a strong interest in software development, networking, and cybersecurity. I enjoy building applications while thinking about how they interact with networks and how they can be secured. Whether I’m developing software, analyzing network traffic, or experimenting with security tools, my goal is to understand systems as a whole and how their different components work together.
 
+<div align="center">
+
+<a href="https://briwa.vercel.app/#terminal"><img src="terminal/terminal.svg" alt="Terminal portfolio" width="100%" /></a>
+
+</div>
+
 </div>
 
 
